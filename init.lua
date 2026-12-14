@@ -487,6 +487,9 @@ do
   vim.pack.add { gh 'stevearc/oil.nvim' }
   require('oil').setup {}
 
+  vim.pack.add { gh 'meanderingprogrammer/render-markdown.nvim' }
+  require('render-markdown').setup {}
+
   -- [[ Fuzzy Finder (files, lsp, etc) ]]
   --
   -- Telescope is a fuzzy finder that comes with a lot of different things that
